@@ -663,14 +663,14 @@ svg.leaflet-image-layer.leaflet-interactive path {
 *{box-sizing:border-box}body{margin:0;color:#173642;background:#f6f7f5;font:14px/1.4 'Segoe UI',sans-serif}header,nav,.row{display:flex;align-items:center;gap:10px}header{background:#10333e;color:white;padding:12px 20px;justify-content:space-between}header strong{font-size:19px}header span{font-size:12px;color:#b9e1dc}nav{background:white;border-bottom:1px solid #dce4e5;padding:10px 16px;flex-wrap:wrap}button,input,select{background:white;font:inherit;color:inherit;padding:8px;border:1px solid #ccd7d9;border-radius:7px;min-width:0}button,select{cursor:pointer}button:hover,button.active{background:#e6f4f1;border-color:#408e86}#search{flex:1;min-width:170px}#full{background:#10675f;color:white}body{display:flex;flex-direction:column;height:100dvh}main{display:grid;grid-template-columns:300px minmax(0,1fr) 335px;min-height:0;flex:1}aside,article{overflow:auto;background:#fff;padding:16px}#map{height:100%;background:#f4f2eb}h2,h3,p{margin:0 0 9px}h2{font-size:21px;line-height:1.2}h3{font-size:15px}small,.muted{color:#536b73;font-size:12px}.row{justify-content:space-between}.item{width:100%;display:grid;grid-template-columns:35px 1fr auto;align-items:center;gap:8px;text-align:left;margin:3px 0;padding:10px 6px}.item small{display:block}.badge{display:inline-grid;place-items:center;border-radius:8px;font-weight:700;height:33px;min-width:33px}.stats{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:#dae7e5;border:1px solid #dae7e5;border-radius:9px;overflow:hidden;margin:14px 0}.stats div{background:#f2f8f6;padding:10px}.stats b{display:block;font-size:18px}.side{padding:10px 0;border-bottom:1px solid #dde6e7;display:grid;grid-template-columns:48px auto}.side b{color:#15625f}.legend{display:flex;gap:10px;flex-wrap:wrap;background:white;font-size:12px;padding:9px 15px;border-top:1px solid #ccd7d9}.dot{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:4px;vertical-align:-1px}a{color:#00685e}details{margin:12px 0}summary{cursor:pointer;font-weight:600}progress{accent-color:#126e69;width:100%}.pin{border-radius:50%;font:bold 12px/22px Arial;text-align:center;border:1px solid white;box-shadow:0 1px 4px #0005}.note{padding:10px;background:#fff4d9;border-radius:6px;font-size:13px}#list{margin-top:8px}#info{overflow-wrap:anywhere}
 @media(max-width:1080px){main{grid-template-columns:230px minmax(0,1fr) 285px}aside,article{padding:10px}}
 @media(max-width:850px){body{height:auto}main{display:flex;flex-direction:column}#map{height:46vh;order:-2}article{order:-1}aside{max-height:48vh}nav{gap:5px;padding:7px}header{padding:9px}header strong{font-size:16px}nav>*{flex:1}#pick{flex-basis:100%}.legend{gap:6px}article,aside{padding:14px}}
-#tabs{display:none}#hybrid{background:#fff;color:#154348;font-weight:600}#hybrid[aria-pressed=true]{background:#ffde93}
-#status{font-size:12px}header span{display:none}#map.far .leaflet-marker-icon{pointer-events:none}#map.far .pin{pointer-events:auto}header strong{margin-right:auto}
+#tabs{display:none}
+#status{font-size:12px}header span{display:none}header strong{margin-right:auto}
 .leaflet-control-attribution{max-width:100%;white-space:normal}.leaflet-bottom.leaflet-right{max-width:85%}
 body.sat .leaflet-overlay-pane path.leaflet-interactive{filter:drop-shadow(0 0 2px #000)}
 @media(max-width:850px),(max-height:490px) and (max-width:950px){
 body{height:100vh;height:100dvh;display:grid;grid-template-rows:auto minmax(0,1fr) auto minmax(0,36%) auto;overflow:hidden}
 body[data-panel=map]{grid-template-rows:auto minmax(0,1fr) auto 0 auto}
-header{grid-row:1;padding:6px 10px;gap:4px}header strong{font-size:14px;line-height:1.15}#hybrid{font-size:13px;min-height:39px;padding:5px 9px;white-space:nowrap}#status{max-width:28%;font-size:10px}
+header{grid-row:1;padding:6px 10px;gap:4px}header strong{font-size:14px;line-height:1.15}#status{max-width:28%;font-size:10px}
 main{display:contents}#map{grid-row:2;height:100%;width:100%;min-height:0;order:0}#tabs{grid-row:3;display:flex;gap:2px;background:#123944;padding:4px}
 #tabs button{border:0;flex:1;padding:4px 0;font-size:13px;min-height:40px;color:#fff;background:transparent;font-weight:600}#tabs button[aria-selected=true]{background:#e2f3ef;color:#12544e}
 nav,article,aside{display:none;grid-row:4;min-height:0;max-height:none;overflow:auto;overscroll-behavior:contain;padding:10px 13px;order:0}
@@ -685,10 +685,10 @@ body{grid-template-columns:minmax(0,1fr) minmax(270px,40%);grid-template-rows:au
 header,.legend{grid-column:1/-1}#map{grid-column:1;grid-row:2/4}#tabs{grid-column:2;grid-row:2}aside,article,nav{grid-column:2;grid-row:3}.legend{grid-row:4}
 body[data-panel=map]{grid-template-columns:1fr;grid-template-rows:auto minmax(0,1fr) auto 0 auto}body[data-panel=map] #map{grid-row:2}body[data-panel=map] #tabs{grid-column:1;grid-row:3}body[data-panel=map] .legend{grid-row:5}
 }
-#map.far .pin{width:10px;height:10px;margin:7px;font-size:0;border-width:1px}
+#map.far .pin{width:17px;height:17px;margin:3.5px;line-height:15px;font-size:10px;border-width:1px}
 #map.mid .pin{width:18px;height:18px;margin:3px;line-height:16px;font-size:10px}
 @media(max-width:850px){.legend{scrollbar-width:none;gap:7px;font-size:10px}.legend::-webkit-scrollbar{display:none}.dot{width:9px;height:9px;margin-right:2px}}
-</style><body data-panel="map"><header><strong>Quito y valles · Hogares B y C+</strong><span>118 perímetros &nbsp; / &nbsp; Quito y valles</span><div role="status" id="status"></div><button id="hybrid" aria-pressed="false" title="Imágenes de Esri con calles y nombres. Requiere internet">Satélite híbrido</button></header>
+ .leaflet-control-layers label{line-height:24px} .leaflet-marker-icon .pin{cursor:pointer} </style><body data-panel="map"><header><strong>Quito y valles · Hogares B y C+</strong><span>118 perímetros &nbsp; / &nbsp; Quito y valles</span><div role="status" id="status"></div></header>
 <div id="tabs" role="tablist"><button data-tab="map">Mapa</button><button data-tab="filters">Filtros</button><button data-tab="list">Lista</button><button data-tab="info">Ficha</button></div>
 <nav><select id="zone" aria-label="Zona"></select><select id="level" aria-label="Prioridad"><option value="-1">Todas las prioridades</option></select><input type="search" id="search" placeholder="Barrio, parroquia, calle o ID" aria-label="Buscar"><select id="pick" aria-label="Elegir perímetro"></select><button id="full">Ver resultados</button><button id="reset">Ver los 118</button></nav>
 <main><aside><h3 id="count"></h3><small>Posición dentro de cada zona · Puntos</small><div id="list"></div></aside><div id="map"></div><article id="info"></article></main>
@@ -785,14 +785,16 @@ zone.add(new Option('Todas las zonas',''));zones.forEach(k=>zone.add(new Option(
 names.forEach((n,i)=>{level.add(new Option(n+' · '+ranges[i],i));$('legend').innerHTML+='<span><i class="dot" style="background:'+colors[i]+'"></i>'+n+' '+ranges[i]+'</span>'});
 $('legend').innerHTML+='<span>┃ Vía probable &nbsp; ┄ Sin verificar &nbsp; <b style="color:#994498">┄</b> Barrio</span>';
 const borders=L.geoJSON(H,{style:{color:'#994498',weight:1.5,dashArray:'4 5',fillOpacity:0},interactive:false}).addTo(map);
-L.control.layers(null,{'Límites barriales':borders}).addTo(map).expand();
+const toggleSat=L.layerGroup();
+L.control.layers(null,{'Límites barriales':borders,'Satélite híbrido Esri':toggleSat},{collapsed:false}).addTo(map);
+document.querySelectorAll('.leaflet-control-layers-selector')[1].id='hybrid';
 L.control.scale({imperial:false}).addTo(map);
 const layer=L.layerGroup().addTo(map);
 let items=[],active;
 const sat=L.tileLayer('https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}',{maxNativeZoom:18,maxZoom:20,attribution:'<a href="https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer">Esri</a>, Vantor, Earthstar Geographics, GIS User Community',keepBuffer:1});
 let loaded=0,failed=0,timer;
 function switchBase(on,msg=''){
- hybrid=on;document.body.classList.toggle('sat',on);$('hybrid').setAttribute('aria-pressed',String(on));$('hybrid').textContent=on?'Ver calles':'Satélite híbrido';
+ hybrid=on;document.body.classList.toggle('sat',on);if(!on&&map.hasLayer(toggleSat))map.removeLayer(toggleSat);
  clearTimeout(timer);$('status').textContent=msg;
  if(on){loaded=failed=0;$('status').textContent='Cargando Esri…';sat.addTo(map);timer=setTimeout(()=>{if(!loaded&&hybrid)switchBase(false,'Esri no disponible')},15000)}
  else sat.remove();
@@ -801,11 +803,11 @@ function switchBase(on,msg=''){
 sat.on('loading',()=>{loaded=failed=0}).on('tileload',()=>{loaded++;if(hybrid)$('status').textContent=''}).on('tileerror',()=>failed++).on('load',()=>{
  if(!hybrid)return;if(failed&&!loaded)switchBase(false,'Esri no disponible');else $('status').textContent=failed?'Imagen parcial':'';
 });
-$('hybrid').onclick=()=>switchBase(!hybrid);
+toggleSat.on('add',()=>switchBase(true)).on('remove',()=>{if(hybrid)switchBase(false)});
 function fitCurrent(){
  if(!layer.getLayers().length)return;
  let bounds=layer.getLayers()[0].getBounds();
- if(bounds.isValid())map.fitBounds(bounds,{paddingTopLeft:[28,40],paddingBottomRight:[28,48],animate:false});
+ if(bounds.isValid())map.fitBounds(bounds,{paddingTopLeft:[33,70],paddingBottomRight:[33,48],animate:false});
 }
 function panel(key){
  document.body.dataset.panel=key;
@@ -816,7 +818,29 @@ document.querySelectorAll('[data-tab]').forEach(b=>b.onclick=()=>{panel(b.datase
 new ResizeObserver(()=>{map.invalidateSize({pan:false,animate:false});fitCurrent()}).observe($('map'));
 panel('map');
 function pins(){const z=map.getZoom();$('map').classList.toggle('far',z<11.75);$('map').classList.toggle('mid',z>=11.75&&z<13.25)}
-map.on('zoomend',pins);
+function separate(){
+ pins();
+ const placed=[],step=map.getZoom()<11.75?18:map.getZoom()<13.25?19:25;
+ const markers=layer.getLayers().filter(l=>l instanceof L.Marker).reverse();
+ for(const m of markers){
+ const el=m.getElement();if(!el)continue;
+ const pt=map.latLngToContainerPoint(m.getLatLng());
+ let dx=0,dy=0;
+ for(let i=0;i<900;i++){
+ if((!map.getBounds().contains(m.getLatLng())|| (pt.x+dx>=11&&pt.x+dx<=map.getSize().x-11&&pt.y+dy>=11&&pt.y+dy<=map.getSize().y-30))&&placed.every(([x,y])=>(x-pt.x-dx)**2+(y-pt.y-dy)**2>=step*step))break;
+ let r=step*(1+Math.floor(i/12)*.48),ang=i*2.39996;
+ dx=Math.round(r*Math.cos(ang));dy=Math.round(r*Math.sin(ang));
+ }
+ placed.push([pt.x+dx,pt.y+dy]);
+ const pin=el.querySelector('.pin');
+ pin.style.transform='translate('+dx+'px,'+dy+'px)';
+ let line=el.querySelector('i');
+ if(!line){line=document.createElement('i');el.prepend(line)}
+ line.style.cssText='position:absolute;left:12px;top:12px;height:1px;background:#35485290;pointer-events:none;transform-origin:left center;width:'+Math.hypot(dx,dy)+'px;transform:rotate('+Math.atan2(dy,dx)+'rad)';
+ el.style.pointerEvents='none';pin.style.pointerEvents='auto';
+ }
+}
+map.on('zoomend moveend',separate);
 function filter(){
  items=D.filter(({properties:p})=>(!zone.value||zone.value==p.zona)&&(level.value<0||tier(p)==level.value)&&(!search.value.trim()||String(p.id_zona)==search.value.trim()||clean([p.parroquias,p.barrios,p.via_norte,p.via_sur,p.via_este,p.via_oeste].join(' ')).includes(clean(search.value.trim())))).sort((a,b)=>zones.indexOf(a.properties.zona)-zones.indexOf(b.properties.zona)||a.properties.rank_perim-b.properties.rank_perim);
  $('count').textContent=items.length+' de 118 perímetros';pick.replaceChildren(new Option('Seleccionar perímetro',''));
@@ -834,6 +858,7 @@ function select(id){
  L.geoJSON(T,{filter:t=>t.properties.id_zona==id,style:t=>({weight:4,color:t.properties.via=='Sin verificar'?(hybrid?'#ffffff':'#646873'):(hybrid?'#53f4de':'#103c4a'),dashArray:t.properties.via=='Sin verificar'?'6 6':null}),onEachFeature:(t,l)=>{let a=t.properties;let msg=a.lado+' · '+a.via+' · '+fmt(a.metros,1)+' m';l.bindTooltip(msg).bindPopup(msg)}}).addTo(layer);
  map.fitBounds(shape.getBounds(),{padding:[32,32]});
  info.innerHTML='<div class="row"><b>'+p.zona+' · ID '+id+'</b><span class="badge" style="'+style(p)+';padding:0 9px">#'+p.rank_perim+' · '+names[tier(p)]+'</span></div><h2 style="margin-top:12px">'+title(p)+'</h2><p class="muted">'+p.parroquias+' · '+p.n+' sectores censales</p><div class="stats">'+[['Puntaje final',fmt(p.pts_perim,2)],['Pureza B y C+',fmt(p.pct,1)+' %'],['Hogares objetivo',fmt(p.bc)],['Hab/km² · Q'+p.q_perim,fmt(p.dens)]].map(([k,v])=>'<div><small>'+k+'</small><b>'+v+'</b></div>').join('')+'</div><h3>Calles por límite</h3><small>'+fmt(p.borde_pct,1)+' % del borde con vía probable</small><progress value="'+p.borde_pct+'" max="100"></progress>'+(p.borde_pct<50?'<p class="note">Cobertura inferior al 50 %. Verifica los tramos discontinuos en campo.</p>':'')+['Norte','Sur','Este','Oeste'].map(k=>'<div class="side"><b>'+k+'</b><span>'+p['via_'+k.toLowerCase()]+'</span></div>').join('')+'<p class="muted">Los metros corresponden al borde censal asociado por cercanía y orientación. Las calles son aproximadas.</p><h3>Barrios por superficie</h3><p>'+p.barrios+'</p>'+(p.barrio_prin.includes('SIN NOMBRE')?'<p class="note">Barrio principal sin identificar. Referencia cercana · '+p.barrio_ref+' a '+p.barrio_ref_m+' m del punto interior.</p>':'')+'<p>Vía cercana al punto interior · '+p.via_ref+' a '+p.via_ref_m+' m. Puede estar fuera del perímetro.</p><a target="_blank" rel="noopener" href="'+p.mapa+'">Abrir ubicación en Google Maps ↗</a><details><summary>Cómo se calculó el puesto</summary><p>Pureza × 0,8 + 5 × (quintil − 1). El quintil compara densidades entre perímetros de la misma zona. El puesto anterior por sectores era '+p.rank_min2+'.</p><p>Fuente censal · 2020 y 2022. Sectores '+p.sectores+'</p></details>';
+ L.marker([p.lat,p.lon],{interactive:false,icon:L.divIcon({className:'',html:'<div class="pin" style="'+style(p)+'">'+p.rank_perim+'</div>',iconSize:[24,24]})}).addTo(layer);
  info.scrollTop=0;if($('tabs').offsetHeight)fitCurrent();
 }
 function overview(){
@@ -842,7 +867,7 @@ function overview(){
  if(!items.length)return;
  let w=L.geoJSON(items,{style:f=>({color:'#404040',weight:1,fillColor:colors[tier(f.properties)],fillOpacity:.75}),onEachFeature:(f,l)=>{let p=f.properties;l.on('click',()=>select(p.id_zona))}}).addTo(layer);
  fitCurrent();
- items.slice().reverse().forEach(({properties:p})=>L.marker([p.lat,p.lon],{icon:L.divIcon({className:'',html:'<div class="pin" style="'+style(p)+'">'+p.rank_perim+'</div>',iconSize:[24,24]}),riseOnHover:true,zIndexOffset:100-p.rank_perim}).bindTooltip(p.zona+' · '+title(p)).on('click',()=>select(p.id_zona)).addTo(layer));
+ items.slice().reverse().forEach(({properties:p})=>L.marker([p.lat,p.lon],{icon:L.divIcon({className:'',html:'<div class="pin" style="'+style(p)+'">'+p.rank_perim+'</div>',iconSize:[24,24]}),riseOnHover:true,zIndexOffset:100-p.rank_perim}).bindTooltip(p.zona+' · '+title(p)).on('click',()=>select(p.id_zona)).addTo(layer));separate();
 }
 $('list').onclick=e=>{const b=e.target.closest('button');if(b){select(b.dataset.id);}};
 zone.onchange=()=>{search.value='';level.value=-1;filter();overview()};level.onchange=search.oninput=()=>{filter();overview()};pick.onchange=()=>select(pick.value);$('full').onclick=()=>{panel('map');overview()};$('reset').onclick=()=>{panel('map');zone.value='';zone.onchange()};
