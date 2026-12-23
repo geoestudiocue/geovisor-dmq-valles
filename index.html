@@ -689,9 +689,10 @@ body[data-panel=map]{grid-template-columns:1fr;grid-template-rows:auto minmax(0,
 #map.mid .pin{width:18px;height:18px;margin:3px;line-height:16px;font-size:10px}
 @media(max-width:850px){.legend{scrollbar-width:none;gap:7px;font-size:10px}.legend::-webkit-scrollbar{display:none}.dot{width:9px;height:9px;margin-right:2px}}
  .leaflet-control-layers label{line-height:24px} .leaflet-marker-icon .pin{cursor:pointer} #group{color:#123944;font-weight:bold;font-size:16px}#pick{max-width:290px}.item{grid-template-columns:39px minmax(0,1fr) auto;overflow-wrap:anywhere}.pin{font-variant-numeric:tabular-nums}.pin.plus{border-radius:4px}#map.far .pin,#map.mid .pin{width:18px;height:18px;margin:3px;line-height:16px;font-size:9px} @media(max-width:850px){header strong{font-size:13px}#group{max-width:143px}#pick{max-width:100%}}#map .pin,#map.far .pin,#map.mid .pin{width:24px;height:24px;margin:0;line-height:21px;font-size:12px;border:1.5px solid white}#map .pin.plus{border-radius:4px}#map.far .pin{width:19px;height:19px;margin:2.5px;line-height:16px;font-size:11px}.badge{white-space:nowrap}#info .row{flex-wrap:wrap}
-</style><body data-panel="map"><header><strong>Quito y valles · ● B / ■ C+</strong><span>40 sectores</span><div role="status" id="status"></div><select id="group" aria-label="Estrato socioeconómico"><option value="">Ambos (40)</option><option value="B">B (20)</option><option value="C+">C+ (20)</option></select></header>
+.estrato{display:flex;align-items:center;gap:8px;font-weight:600;color:#123944;grid-column:1/-1}.estrato select{flex:1;min-height:40px}#group{max-width:none;font-size:16px;background:#e4f5f2;border-color:#559c94}#pick{min-width:0}@media(max-width:850px){#pick{max-width:none}}
+</style><body data-panel="map"><header><strong>Quito y valles · ● B / ■ C+</strong><span>40 sectores</span><div role="status" id="status"></div></header>
 <div id="tabs" role="tablist"><button data-tab="map">Mapa</button><button data-tab="filters">Filtros</button><button data-tab="list">Lista</button><button data-tab="info">Ficha</button></div>
-<nav><select id="zone" aria-label="Zona"></select><select id="level" aria-label="Puesto por zona"><option value="-1">Todos los puestos</option></select><input type="search" id="search" placeholder="Barrio, calle o código censal" aria-label="Buscar"><select id="pick" aria-label="Elegir sector"></select><button id="full">Ver resultados</button><button id="reset">Restablecer</button></nav>
+<nav><label class="estrato">Estrato <select id="group" aria-label="Estrato socioeconómico"><option value="">Ambos (40)</option><option value="B">B (20)</option><option value="C+">C+ (20)</option></select></label><select id="zone" aria-label="Zona"></select><select id="level" aria-label="Puesto por zona"><option value="-1">Todos los puestos</option></select><input type="search" id="search" placeholder="Barrio, calle o código censal" aria-label="Buscar"><select id="pick" aria-label="Elegir sector"></select><button id="full">Ver resultados</button><button id="reset">Restablecer</button></nav>
 <main><aside><h3 id="count"></h3><small>Puesto por zona y estrato · Hab/km²</small><div id="list"></div></aside><div id="map"></div><article id="info"></article></main>
 <div class="legend" id="legend"><b>Puesto por zona</b></div>
 <script>/*BSD 2-Clause License
@@ -855,5 +856,5 @@ function overview(){
 }
 $('list').onclick=e=>{const b=e.target.closest('button');if(b){select(b.dataset.id);}};
 zone.onchange=()=>{search.value='';level.value=-1;filter();overview()};level.onchange=search.oninput=()=>{filter();overview()};pick.onchange=()=>select(pick.value);$('full').onclick=()=>{panel('map');overview()};$('reset').onclick=()=>{panel('map');$('group').value='';zone.value='';zone.onchange()};
-$('group').onchange=()=>{zone.value='';zone.onchange()};zone.value='';zone.onchange();
+$('group').onchange=()=>{filter();overview()};zone.value='';zone.onchange();
 </script></html>
